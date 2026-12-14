@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>திருக்குறள் • Thirukkural Reader & Web App</title>
+  <title>திருக்குறள் • முழுமையான 1330 குறள்கள் (All 1330 Thirukkural)</title>
   
-  <!-- SEO & PWA Meta Tags -->
-  <meta name="description" content="முழுமையான திருக்குறள் உரை மற்றும் ஆங்கில விளக்கங்களுடன் - All 1330 Thirukkural with Tamil and English meanings.">
+  <meta name="description" content="முழுமையான 1330 திருக்குறள் - மு. வரதராசனார், சாலமன் பாப்பையா, கலைஞர் உரை மற்றும் ஆங்கில விளக்கங்களுடன்.">
   <meta name="theme-color" content="#c2410c">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -15,7 +14,6 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>📜</text></svg>">
 
-  <!-- Google Fonts for crisp Tamil & English typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mukta+Malar:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -73,7 +71,7 @@
     }
 
     .header-container {
-      max-width: 800px;
+      max-width: 840px;
       margin: 0 auto;
       padding: 12px 16px;
       display: flex;
@@ -91,8 +89,8 @@
     .brand-icon {
       background: var(--primary);
       color: white;
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
       display: flex;
       align-items: center;
@@ -131,7 +129,7 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 500;
       transition: all 0.2s;
     }
@@ -143,35 +141,15 @@
     }
 
     main {
-      max-width: 800px;
+      max-width: 840px;
       width: 100%;
       margin: 0 auto;
       padding: 20px 16px;
       flex: 1;
     }
 
-    .hero-banner {
-      background: linear-gradient(135deg, var(--primary) 0%, #ea580c 100%);
-      color: #ffffff;
-      padding: 20px;
-      border-radius: var(--radius);
-      margin-bottom: 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .hero-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .hero-subtitle {
-      font-size: 13px;
-      opacity: 0.95;
-    }
-
     .search-box {
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       position: relative;
     }
 
@@ -201,12 +179,37 @@
       font-size: 18px;
     }
 
+    .filter-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .chapter-select {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .chapter-select:focus {
+      border-color: var(--primary);
+    }
+
     .quick-actions {
       display: flex;
       gap: 8px;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
       overflow-x: auto;
-      padding-bottom: 6px;
+      padding-bottom: 4px;
     }
 
     .chip {
@@ -215,7 +218,7 @@
       color: var(--text-muted);
       padding: 6px 14px;
       border-radius: 20px;
-      font-size: 14px;
+      font-size: 13.5px;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.2s;
@@ -228,13 +231,22 @@
       border-color: var(--primary);
     }
 
+    .status-summary {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
     .kural-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px;
       box-shadow: var(--shadow);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
@@ -263,7 +275,7 @@
     }
 
     .verse {
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       font-weight: 600;
       line-height: 1.85;
       color: var(--text-main);
@@ -286,7 +298,7 @@
     }
 
     .exp-item {
-      font-size: 14.5px;
+      font-size: 14px;
     }
 
     .exp-title {
@@ -340,8 +352,12 @@
 
     .loader {
       text-align: center;
-      padding: 40px;
+      padding: 60px 20px;
       color: var(--text-muted);
+      font-size: 16px;
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
     }
 
     footer {
@@ -379,11 +395,11 @@
 
   <header>
     <div class="header-container">
-      <div class="brand" onclick="resetToDaily()">
+      <div class="brand" onclick="resetToHome()">
         <div class="brand-icon">கு</div>
         <div>
           <h1>திருக்குறள்</h1>
-          <span>THIRUKKURAL READER</span>
+          <span>முழுமையான 1330 குறள்கள்</span>
         </div>
       </div>
       <div class="header-actions">
@@ -398,160 +414,179 @@
   </header>
 
   <main>
-    <!-- Daily Banner -->
-    <div class="hero-banner" id="heroBanner">
-      <div class="hero-title">🌟 இன்றைய குறள் (Kural of the Day)</div>
-      <div class="hero-subtitle">தினமும் ஒரு திருக்குறளைப் படித்து நல்வழி அடைவோம்.</div>
-    </div>
-
-    <!-- Search Input (Supports all 1330 via dynamic API + offline fallback) -->
+    <!-- Search Box (Instant across all 1330) -->
     <div class="search-box">
       <span class="search-icon">🔍</span>
       <input 
         type="text" 
         id="searchInput" 
         class="search-input" 
-        placeholder="குறள் எண் (1-1330) அல்லது சொல் தேடுக... (e.g. 1, அன்பு, கடவுள்)"
+        placeholder="குறள் எண் (1-1330), சொல், அல்லது அதிகாரம்... (எ.கா: 400, கல்வி, அன்பு)"
         oninput="handleSearch()"
       >
     </div>
 
-    <!-- Quick Navigation Chips -->
+    <!-- Section Filter Chips -->
     <div class="quick-actions">
-      <button class="chip active" onclick="filterBySection('all', this)">அனைத்தும் (All)</button>
-      <button class="chip" onclick="filterBySection('அறத்துப்பால்', this)">அறத்துப்பால் (Virtue)</button>
-      <button class="chip" onclick="filterBySection('பொருட்பால்', this)">பொருட்பால் (Wealth)</button>
-      <button class="chip" onclick="filterBySection('காமத்துப்பால்', this)">காமத்துப்பால் (Love)</button>
+      <button class="chip active" onclick="filterBySection('all', this)">அனைத்தும் (1330)</button>
+      <button class="chip" onclick="filterBySection('அறத்துப்பால்', this)">அறத்துப்பால் (1-380)</button>
+      <button class="chip" onclick="filterBySection('பொருட்பால்', this)">பொருட்பால் (381-1080)</button>
+      <button class="chip" onclick="filterBySection('காமத்துப்பால்', this)">காமத்துப்பால் (1081-1330)</button>
     </div>
 
-    <!-- List of Kurals Container -->
-    <div id="kuralContainer"></div>
+    <!-- Chapter Selector Dropdown (133 Chapters) -->
+    <div class="filter-row">
+      <select id="chapterSelect" class="chapter-select" onchange="handleChapterSelect()">
+        <option value="">📖 அனைத்து அதிகாரங்கள் (133 Chapters) - அல்லது அதிகாரத்தைத் தேர்ந்தெடுக்கவும்</option>
+      </select>
+    </div>
+
+    <!-- Summary of results -->
+    <div class="status-summary" id="statusSummary">
+      <span>1330 குறள்கள் ஏற்றப்படுகின்றன...</span>
+    </div>
+
+    <!-- Kurals Container -->
+    <div id="kuralContainer">
+      <div class="loader">
+        ⏳ முழுமையான 1330 திருக்குறள்கள் ஏற்றப்படுகின்றன...
+      </div>
+    </div>
 
     <!-- Pagination Controls -->
-    <div class="pagination-bar" id="paginationBar">
-      <button class="icon-btn" id="prevBtn" onclick="changePage(-1)">← முந்தையவை</button>
+    <div class="pagination-bar" id="paginationBar" style="display: none;">
+      <button class="icon-btn" id="prevBtn" onclick="changePage(-1)">← முந்தைய 10</button>
       <span id="pageInfo" style="font-size: 14px; color: var(--text-muted);">பக்கம் 1</span>
-      <button class="icon-btn" id="nextBtn" onclick="changePage(1)">அடுத்தவை →</button>
+      <button class="icon-btn" id="nextBtn" onclick="changePage(1)">அடுத்த 10 →</button>
     </div>
   </main>
 
   <footer>
-    வள்ளுவன் தந்த திருக்குறள் • Thirukkural Web Application
+    வள்ளுவன் தந்த திருக்குறள் • Thirukkural 1330 Complete Reader
   </footer>
 
   <div id="toast" class="toast">குறள் நகலெடுக்கப்பட்டது! (Copied!)</div>
 
   <script>
-    // Embedded Starter Offline Dataset
-    const initialDataset = [
-      {
-        number: 1,
-        line1: "அகர முதல எழுத்தெல்லாம் ஆதி",
-        line2: "பகவன் முதற்றே உலகு.",
-        section: "அறத்துப்பால்",
-        sectionEng: "Virtue",
-        chapter: "கடவுள் வாழ்த்து",
-        chapterEng: "The Praise of God",
-        muVa: "எழுத்துக்கள் எல்லாம் அகரத்தை முதலாகக் கொண்டிருக்கின்றன; அதுபோல உலகம் கடவுளை முதலாகக் கொண்டிருக்கிறது.",
-        pappaiah: "எழுத்துக்கள் எல்லாம் 'அ' வில் தொடங்குகின்றன. அதுபோல உலகம் கடவுளில் தொடங்குகிறது.",
-        english: "'A' leads letters; the Ancient Lord Leads and bounds the entire world."
-      },
-      {
-        number: 2,
-        line1: "கற்றதனா லாய பயனென்கொல் வாலறிவன்",
-        line2: "நற்றாள் தொழாஅர் எனின்.",
-        section: "அறத்துப்பால்",
-        sectionEng: "Virtue",
-        chapter: "கடவுள் வாழ்த்து",
-        chapterEng: "The Praise of God",
-        muVa: "தூய அறிவு வடிவாக விளங்கும் இறைவனுடைய நல்ல திருவடிகளை தொழாமல் இருப்பாரானால், அவர் கற்ற கல்வியினால் ஆகிய பயன் என்ன?",
-        pappaiah: "தூய அறிவு வடிவாய் இருக்கும் இறைவனின் திருவடிகளை வணங்காதவர், கற்ற கல்வியினால் என்ன பயன்?",
-        english: "What fruit has learning got, unless each bowing pays To Him, the Pure Intellect's feet, his reverent praise?"
-      },
-      {
-        number: 3,
-        line1: "மலர்மிசை ஏகினான் மாணடி சேர்ந்தார்",
-        line2: "நிலமிசை நீடுவாழ் வார்.",
-        section: "அறத்துப்பால்",
-        sectionEng: "Virtue",
-        chapter: "கடவுள் வாழ்த்து",
-        chapterEng: "The Praise of God",
-        muVa: "அன்பரின் அகமாகிய மலரில் வீற்றிருக்கும் கடவுளின் சிறந்த திருவடிகளை பொருந்தி நினைக்கின்றவர், இன்ப உலகில் நிலைத்து வாழ்வர்.",
-        pappaiah: "மனமாகிய மலர் மீது சென்று இருப்பவனாகிய இறைவனின் சிறந்த திருவடிகளை எப்போதும் நினைப்பவர் இப்பூமியில் நீண்ட காலம் வாழ்வர்.",
-        english: "Long live they on this earth who reach the feet of Lord, Who walks in flowery minds of men adored."
-      },
-      {
-        number: 4,
-        line1: "வேண்டுதல் வேண்டாமை இலானடி சேர்ந்தார்க்கு",
-        line2: "யாண்டும் இடும்பை இல.",
-        section: "அறத்துப்பால்",
-        sectionEng: "Virtue",
-        chapter: "கடவுள் வாழ்த்து",
-        chapterEng: "The Praise of God",
-        muVa: "விருப்பு வெறுப்பு இல்லாத இறைவனின் திருவடிகளைப் பொருந்தி நினைக்கின்றவருக்கு எக்காலத்திலும் எவ்விடத்திலும் துன்பம் இல்லை.",
-        pappaiah: "விருப்பு வெறுப்பு இல்லாத இறைவனின் திருவடிகளைச் சேர்ந்தவர்களுக்கு எப்போதுமே துன்பம் இல்லை.",
-        english: "To those who reach the feet of Him whom likes and dislikes flee, No misery comes at any time or any place to be."
-      },
-      {
-        number: 5,
-        line1: "இருள்சேர் இருவினையும் சேரா இறைவன்",
-        line2: "பொருள்சேர் புகழ்புரிந்தார் மாட்டு.",
-        section: "அறத்துப்பால்",
-        sectionEng: "Virtue",
-        chapter: "கடவுள் வாழ்த்து",
-        chapterEng: "The Praise of God",
-        muVa: "இறைவனுடைய உண்மைப் புகழை விரும்பி அன்பு செலுத்துகின்றவரிடம் அறியாமையால் விளையும் இருவகை வினைகளும் சேர்வதில்லை.",
-        pappaiah: "இறைவனின் மெய்ப் புகழை விரும்பி அவனையே தொழும் பக்தர்களிடம் நல்வினை, தீவினை என்னும் இருவகை மாயைகளும் சேராது.",
-        english: "The two-fold deeds of darkness will not cleave to those who sing With joy the praise of truth divine, the Glorious King."
-      },
-      {
-        number: 391,
-        line1: "கற்க கசடறக் கற்பவை கற்றபின்",
-        line2: "நிற்க அதற்குத் தக.",
-        section: "பொருட்பால்",
-        sectionEng: "Wealth",
-        chapter: "கல்வி",
-        chapterEng: "Learning",
-        muVa: "கல்வி கற்கத் தகுந்த நூல்களைக் குற்றமறக் கற்க வேண்டும்; அவ்வாறு கற்ற பிறகு, கற்ற கல்விக்கு ஏற்றவாறு நெறியில் நிற்க வேண்டும்.",
-        pappaiah: "கற்க வேண்டிய நூல்களைப் பிழையின்றி கற்க; கற்றபடி தன் வாழ்க்கையில் தவறாமல் நடக்க.",
-        english: "So learn that you may full and faultless learning gain, Then in its path stand firm and true, the learned way maintain."
-      },
-      {
-        number: 392,
-        line1: "எண்ணென்ப ஏனை எழுத்தென்ப இவ்விரண்டும்",
-        line2: "கண்ணென்ப வாழும் உயிர்க்கு.",
-        section: "பொருட்பால்",
-        sectionEng: "Wealth",
-        chapter: "கல்வி",
-        chapterEng: "Learning",
-        muVa: "எண் என்று சொல்லப்படுபவையும், எழுத்து என்று சொல்லப்படுபவையும் ஆகிய இந்த இரண்டு கலைகளையும் வாழும் மக்களுக்கு கண்கள் என்று கூறுவர்.",
-        pappaiah: "எண்ணும் எழுத்தும் ஆகிய இரண்டு கலைகளையும் மனிதர்களுக்குரிய இரு கண்கள் என்று பெரியோர் கூறுவர்.",
-        english: "Numbers and letters, these two names, wise men declare to be The twin illuminating eyes of all humanity."
-      },
-      {
-        number: 1101,
-        line1: "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும்",
-        line2: "ஒண்டொடி கண்ணே உள.",
-        section: "காமத்துப்பால்",
-        sectionEng: "Love",
-        chapter: "புணர்ச்சி மகிழ்தல்",
-        chapterEng: "The Joy of Sexual Union",
-        muVa: "பார்த்தல், கேட்டல், சுவைத்தல், நுகர்தல், தொடுதல் என்று சொல்லப்படும் ஐந்து புலன்களின் இன்பங்களும் இந்த அழகிய வளையல் அணிந்தவளிடம் உள்ளன.",
-        pappaiah: "பார்த்தல், கேட்டல், சுவைத்தல், முகர்தல், தொடுதல் எனும் ஐம்புலன் இன்பங்களும் இந்த ஒளிபொருந்திய வளையல் அணிந்தவளிடம் ஒருங்கே உள்ளன.",
-        english: "Sight, sound, taste, smell and touch: all pleasures five-fold stream, Combined in her alone who wears the lustrous bracelets' gleam."
-      }
-    ];
-
+    let allKurals = [];
+    let allChapters = [];
+    let filteredKurals = [];
     let currentSection = 'all';
+    let currentChapterNum = '';
     let currentPage = 1;
-    const pageSize = 5;
-    let filteredKurals = [...initialDataset];
-    let searchTimeout = null;
+    const pageSize = 10;
+
+    // Helper: Map kural number to Section and Chapter details
+    function getKuralMeta(kuralNum) {
+      let section = 'அறத்துப்பால்';
+      let sectionEng = 'Virtue';
+      if (kuralNum > 1080) {
+        section = 'காமத்துப்பால்';
+        sectionEng = 'Love';
+      } else if (kuralNum > 380) {
+        section = 'பொருட்பால்';
+        sectionEng = 'Wealth';
+      }
+
+      const chapterNum = Math.ceil(kuralNum / 10);
+      const chap = allChapters.find(c => c.num === chapterNum);
+      const chapterName = chap ? chap.name : `அதிகாரம் ${chapterNum}`;
+      const chapterEng = chap ? chap.trans : '';
+
+      return { section, sectionEng, chapterNum, chapterName, chapterEng };
+    }
+
+    // Load full dataset (loads local thirukkural.json with automatic fallback to CDN)
+    async function loadFullDataset() {
+      try {
+        // Try local file first, then fall back to GitHub raw CDN
+        let res = await fetch('thirukkural.json').catch(() => null);
+        if (!res || !res.ok) {
+          res = await fetch('https://raw.githubusercontent.com/tk120404/thirukkural/master/thirukkural.json');
+        }
+        const data = await res.json();
+        
+        // Also fetch detail.json for exact chapter names
+        let detailRes = await fetch('detail.json').catch(() => null);
+        if (!detailRes || !detailRes.ok) {
+          detailRes = await fetch('https://raw.githubusercontent.com/tk120404/thirukkural/master/detail.json');
+        }
+        const detailData = await detailRes.json();
+
+        // Parse Chapters
+        allChapters = [];
+        detailData[0].section.detail.forEach(sec => {
+          sec.chapterGroup.detail.forEach(grp => {
+            grp.chapters.detail.forEach(chap => {
+              allChapters.push({
+                num: chap.number,
+                name: chap.name,
+                trans: chap.translation,
+                secTam: sec.name,
+                secEng: sec.translation,
+                start: chap.start,
+                end: chap.end
+              });
+            });
+          });
+        });
+
+        // Populate Chapter Dropdown
+        populateChapterDropdown();
+
+        // Process all 1330 kurals
+        allKurals = data.kural.map(k => {
+          const meta = getKuralMeta(k.Number);
+          return {
+            number: k.Number,
+            line1: k.Line1,
+            line2: k.Line2,
+            translation: k.Translation || '',
+            explanation: k.explanation || k.Translation || '',
+            couplet: k.couplet || '',
+            muVa: k.mv || '',
+            pappaiah: k.sp || '',
+            karunanidhi: k.mk || '',
+            section: meta.section,
+            sectionEng: meta.sectionEng,
+            chapter: meta.chapterName,
+            chapterEng: meta.chapterEng,
+            chapterNum: meta.chapterNum
+          };
+        });
+
+        filteredKurals = [...allKurals];
+        currentPage = 1;
+        renderKurals();
+
+      } catch (err) {
+        console.error('Failed to load full dataset:', err);
+        document.getElementById('kuralContainer').innerHTML = `
+          <div class="loader" style="color: #dc2626;">
+            ❌ குறள்கள் ஏற்றுவதில் பிழை ஏற்பட்டது. இணைய இணைப்பை சரிபார்க்கவும்.
+          </div>
+        `;
+      }
+    }
+
+    function populateChapterDropdown() {
+      const select = document.getElementById('chapterSelect');
+      select.innerHTML = '<option value="">📖 அனைத்து அதிகாரங்கள் (133 Chapters) - அதிகாரத்தைத் தேர்ந்தெடுக்கவும்</option>';
+      allChapters.forEach(chap => {
+        const opt = document.createElement('option');
+        opt.value = chap.num;
+        opt.innerText = `${chap.num}. ${chap.name} (${chap.trans}) [${chap.secTam}]`;
+        select.appendChild(opt);
+      });
+    }
 
     function renderKurals() {
       const container = document.getElementById('kuralContainer');
       const start = (currentPage - 1) * pageSize;
       const paginatedItems = filteredKurals.slice(start, start + pageSize);
+
+      const statusEl = document.getElementById('statusSummary');
+      statusEl.innerHTML = `<span>மொத்தம் <strong>${filteredKurals.length}</strong> குறள்கள் உள்ளன</span>`;
 
       if (paginatedItems.length === 0) {
         container.innerHTML = `
@@ -569,7 +604,7 @@
         <div class="kural-card">
           <div class="kural-header">
             <span class="kural-badge">குறள் ${k.number}</span>
-            <span class="kural-category">${k.section} • ${k.chapter} (${k.chapterEng || ''})</span>
+            <span class="kural-category">${k.section} • அதிகாரம் ${k.chapterNum}: ${k.chapter} (${k.chapterEng})</span>
           </div>
 
           <div class="verse">
@@ -578,18 +613,27 @@
           </div>
 
           <div class="explanation-group">
+            ${k.muVa ? `
             <div class="exp-item">
               <div class="exp-title">📖 மு. வரதராசனார் விளக்கம்:</div>
-              <div class="exp-text">${k.muVa || 'விளக்கம் கிடைக்கிறது...'}</div>
-            </div>
+              <div class="exp-text">${k.muVa}</div>
+            </div>` : ''}
+
             ${k.pappaiah ? `
             <div class="exp-item">
               <div class="exp-title">🗣 சாலமன் பாப்பையா உரை:</div>
               <div class="exp-text">${k.pappaiah}</div>
             </div>` : ''}
+
+            ${k.karunanidhi ? `
+            <div class="exp-item">
+              <div class="exp-title">✍️ கலைஞர் உரை:</div>
+              <div class="exp-text">${k.karunanidhi}</div>
+            </div>` : ''}
+
             <div class="exp-item">
               <div class="exp-title">🌐 English Meaning:</div>
-              <div class="exp-text">${k.english || 'Translation available...'}</div>
+              <div class="exp-text">${k.explanation || k.translation}</div>
             </div>
           </div>
 
@@ -605,65 +649,35 @@
       `).join('');
 
       const totalPages = Math.ceil(filteredKurals.length / pageSize) || 1;
-      document.getElementById('pageInfo').innerText = `பக்கம் ${currentPage} / ${totalPages} (${filteredKurals.length} குறள்கள்)`;
+      document.getElementById('pageInfo').innerText = `பக்கம் ${currentPage} / ${totalPages}`;
       document.getElementById('prevBtn').disabled = currentPage === 1;
       document.getElementById('nextBtn').disabled = currentPage >= totalPages;
     }
 
-    async function handleSearch() {
+    function handleSearch() {
       const query = document.getElementById('searchInput').value.trim().toLowerCase();
       const num = parseInt(query, 10);
 
-      // If user types an exact Kural Number from 1 to 1330
-      if (!isNaN(num) && num >= 1 && num <= 1330) {
-        const foundLocal = initialDataset.find(k => k.number === num);
-        if (foundLocal) {
-          filteredKurals = [foundLocal];
-          currentPage = 1;
-          renderKurals();
-          return;
-        }
+      filteredKurals = allKurals.filter(k => {
+        // Filter by section
+        if (currentSection !== 'all' && k.section !== currentSection) return false;
 
-        // Fetch dynamically from open-source Thirukkural API
-        clearTimeout(searchTimeout);
-        searchTimeout = setTimeout(async () => {
-          document.getElementById('kuralContainer').innerHTML = `<div class="loader">குறள் ${num} ஏற்றப்படுகிறது...</div>`;
-          try {
-            const res = await fetch(`https://api-thirukkural.vercel.app/api?num=${num}`);
-            const data = await res.json();
-            const fetchedKural = {
-              number: data.number,
-              line1: data.line1,
-              line2: data.line2,
-              section: data.sect_tam,
-              sectionEng: data.sect_eng,
-              chapter: data.chap_tam,
-              chapterEng: data.chap_eng,
-              muVa: data.tam_exp,
-              pappaiah: data.tam_exp,
-              english: data.eng_exp
-            };
-            filteredKurals = [fetchedKural];
-            currentPage = 1;
-            renderKurals();
-          } catch (e) {
-            console.error("API error", e);
-          }
-        }, 300);
-        return;
-      }
-
-      // Keyword search over local dataset
-      filteredKurals = initialDataset.filter(k => {
-        const matchesSection = currentSection === 'all' || k.section === currentSection;
-        if (!matchesSection) return false;
+        // Filter by chapter dropdown
+        if (currentChapterNum && k.chapterNum !== parseInt(currentChapterNum, 10)) return false;
 
         if (!query) return true;
+
+        // Exact number search
+        if (!isNaN(num) && k.number === num) return true;
+
+        // Text search across lines, explanations, chapter
         return k.line1.toLowerCase().includes(query) ||
                k.line2.toLowerCase().includes(query) ||
                k.chapter.toLowerCase().includes(query) ||
-               k.english.toLowerCase().includes(query) ||
-               k.muVa.toLowerCase().includes(query);
+               k.muVa.toLowerCase().includes(query) ||
+               k.pappaiah.toLowerCase().includes(query) ||
+               k.explanation.toLowerCase().includes(query) ||
+               k.translation.toLowerCase().includes(query);
       });
 
       currentPage = 1;
@@ -674,6 +688,16 @@
       currentSection = section;
       document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
       btn.classList.add('active');
+
+      // Reset chapter selection if section changed
+      document.getElementById('chapterSelect').value = '';
+      currentChapterNum = '';
+
+      handleSearch();
+    }
+
+    function handleChapterSelect() {
+      currentChapterNum = document.getElementById('chapterSelect').value;
       handleSearch();
     }
 
@@ -683,20 +707,23 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    async function getRandomKural() {
-      const randomNum = Math.floor(Math.random() * 1330) + 1;
-      document.getElementById('searchInput').value = randomNum;
+    function getRandomKural() {
+      const randomIdx = Math.floor(Math.random() * allKurals.length);
+      const randomKural = allKurals[randomIdx];
+      document.getElementById('searchInput').value = randomKural.number;
       handleSearch();
-      showToast(`குறள் ${randomNum} காட்டப்படுகிறது`);
+      showToast(`குறள் ${randomKural.number} காட்டப்படுகிறது`);
     }
 
-    function resetToDaily() {
+    function resetToHome() {
       document.getElementById('searchInput').value = '';
+      document.getElementById('chapterSelect').value = '';
+      currentChapterNum = '';
       currentSection = 'all';
       document.querySelectorAll('.chip').forEach((c, idx) => {
         c.classList.toggle('active', idx === 0);
       });
-      filteredKurals = [...initialDataset];
+      filteredKurals = [...allKurals];
       currentPage = 1;
       renderKurals();
     }
@@ -714,9 +741,9 @@
     }
 
     function copyKural(number) {
-      const k = filteredKurals.find(item => item.number === number) || initialDataset.find(item => item.number === number);
+      const k = allKurals.find(item => item.number === number);
       if (!k) return;
-      const text = `திருக்குறள் ${k.number}\n\n${k.line1}\n${k.line2}\n\nவிளக்கம்:\n${k.muVa}\n\nEnglish:\n${k.english}`;
+      const text = `திருக்குறள் ${k.number}\n\n${k.line1}\n${k.line2}\n\nமு.வ உரை:\n${k.muVa}\n\nசாலமன் பாப்பையா:\n${k.pappaiah}\n\nEnglish:\n${k.explanation || k.translation}`;
       navigator.clipboard.writeText(text).then(() => {
         showToast('குறள் நகலெடுக்கப்பட்டது!');
       });
@@ -736,15 +763,15 @@
       document.getElementById('themeToggle').innerText = next === 'dark' ? '☀️' : '🌙';
     }
 
-    // Register Service Worker for PWA
+    // Register PWA Service Worker
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
         navigator.serviceWorker.register('sw.js').catch(err => console.log('SW registration skipped:', err));
       });
     }
 
-    // Initial render
-    renderKurals();
+    // Start loading full dataset
+    loadFullDataset();
   </script>
 </body>
 </html>

@@ -1,9 +1,11 @@
-// Simple Service Worker for Offline PWA Support
-const CACHE_NAME = 'thirukkural-v1';
+// Complete Offline PWA Service Worker for Thirukkural 1330
+const CACHE_NAME = 'thirukkural-full-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './manifest.json'
+  './manifest.json',
+  './thirukkural.json',
+  './detail.json'
 ];
 
 self.addEventListener('install', (event) => {
